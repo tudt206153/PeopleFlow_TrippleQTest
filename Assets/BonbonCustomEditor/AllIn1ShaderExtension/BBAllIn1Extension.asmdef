@@ -1,0 +1,17 @@
+{
+    "name": "BBAllIn1Extension",
+    "rootNamespace": "",
+    "references": [
+        "GUID:60e60a073d640414d92685f3d097ff2f",
+        "GUID:d153d8c36e2f2714e8048043b8f0c481"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

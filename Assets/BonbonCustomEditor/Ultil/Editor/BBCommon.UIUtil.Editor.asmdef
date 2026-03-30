@@ -1,0 +1,19 @@
+{
+    "name": "BBCommon.UIUtil.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:d153d8c36e2f2714e8048043b8f0c481",
+        "GUID:0005641841d4aa54a9ab47b42d6b14b3"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
