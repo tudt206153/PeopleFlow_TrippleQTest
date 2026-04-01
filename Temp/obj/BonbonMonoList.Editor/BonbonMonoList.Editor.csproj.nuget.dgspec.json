@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "restore": {
+    "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.Editor.csproj": {}
+  },
+  "projects": {
+    "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.csproj",
+        "projectName": "BonbonMonoList",
+        "projectPath": "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.csproj",
+        "packagesPath": "C:\\Users\\tu\\.nuget\\packages\\",
+        "outputPath": "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\Temp\\obj\\BonbonMonoList\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\tu\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.Editor.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.Editor.csproj",
+        "projectName": "BonbonMonoList.Editor",
+        "projectPath": "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.Editor.csproj",
+        "packagesPath": "C:\\Users\\tu\\.nuget\\packages\\",
+        "outputPath": "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\Temp\\obj\\BonbonMonoList.Editor\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\tu\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netstandard2.1"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {
+              "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.csproj": {
+                "projectPath": "d:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonMonoList.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

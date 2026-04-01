@@ -1,0 +1,332 @@
+{
+  "version": 3,
+  "targets": {
+    ".NETStandard,Version=v2.1": {
+      "Assembly-CSharp-firstpass/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "BBAllIn1Extension": "1.0.0",
+          "BBAllIn1Extension.Editor": "1.0.0",
+          "BBCommon.UIUtil.Editor": "1.0.0",
+          "BonbonCustom": "1.0.0",
+          "BonbonCustom.Editor": "1.0.0",
+          "BonbonCustom.Ultils": "1.0.0",
+          "BonbonMonoList": "1.0.0",
+          "BonbonMonoList.Editor": "1.0.0",
+          "Bonbongame.Extensions": "1.0.0",
+          "MCPForUnity.Editor": "1.0.0",
+          "MCPForUnity.Runtime": "1.0.0",
+          "Sirenix.OdinInspector.Modules.UnityMathematics": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Assembly-CSharp-firstpass.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Assembly-CSharp-firstpass.dll": {}
+        }
+      },
+      "BBAllIn1Extension/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "BonbonCustom": "1.0.0",
+          "Bonbongame.Extensions": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/BBAllIn1Extension.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BBAllIn1Extension.dll": {}
+        }
+      },
+      "BBAllIn1Extension.Editor/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "BBAllIn1Extension": "1.0.0",
+          "BonbonCustom": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/BBAllIn1Extension.Editor.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BBAllIn1Extension.Editor.dll": {}
+        }
+      },
+      "BBCommon.UIUtil.Editor/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "BonbonCustom": "1.0.0",
+          "BonbonCustom.Ultils": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/BBCommon.UIUtil.Editor.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BBCommon.UIUtil.Editor.dll": {}
+        }
+      },
+      "BonbonCustom/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "compile": {
+          "bin/placeholder/BonbonCustom.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BonbonCustom.dll": {}
+        }
+      },
+      "BonbonCustom.Editor/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "BonbonCustom": "1.0.0",
+          "Bonbongame.Extensions": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/BonbonCustom.Editor.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BonbonCustom.Editor.dll": {}
+        }
+      },
+      "BonbonCustom.Ultils/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "BonbonCustom": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/BonbonCustom.Ultils.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BonbonCustom.Ultils.dll": {}
+        }
+      },
+      "Bonbongame.Extensions/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "compile": {
+          "bin/placeholder/Bonbongame.Extensions.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Bonbongame.Extensions.dll": {}
+        }
+      },
+      "BonbonMonoList/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "compile": {
+          "bin/placeholder/BonbonMonoList.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BonbonMonoList.dll": {}
+        }
+      },
+      "BonbonMonoList.Editor/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "BonbonMonoList": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/BonbonMonoList.Editor.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/BonbonMonoList.Editor.dll": {}
+        }
+      },
+      "MCPForUnity.Editor/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "dependencies": {
+          "MCPForUnity.Runtime": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/MCPForUnity.Editor.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/MCPForUnity.Editor.dll": {}
+        }
+      },
+      "MCPForUnity.Runtime/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "compile": {
+          "bin/placeholder/MCPForUnity.Runtime.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/MCPForUnity.Runtime.dll": {}
+        }
+      },
+      "Sirenix.OdinInspector.Modules.UnityMathematics/1.0.0": {
+        "type": "project",
+        "framework": ".NETStandard,Version=v2.1",
+        "compile": {
+          "bin/placeholder/Sirenix.OdinInspector.Modules.UnityMathematics.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Sirenix.OdinInspector.Modules.UnityMathematics.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Assembly-CSharp-firstpass/1.0.0": {
+      "type": "project",
+      "path": "Assembly-CSharp-firstpass.csproj",
+      "msbuildProject": "Assembly-CSharp-firstpass.csproj"
+    },
+    "BBAllIn1Extension/1.0.0": {
+      "type": "project",
+      "path": "BBAllIn1Extension.csproj",
+      "msbuildProject": "BBAllIn1Extension.csproj"
+    },
+    "BBAllIn1Extension.Editor/1.0.0": {
+      "type": "project",
+      "path": "BBAllIn1Extension.Editor.csproj",
+      "msbuildProject": "BBAllIn1Extension.Editor.csproj"
+    },
+    "BBCommon.UIUtil.Editor/1.0.0": {
+      "type": "project",
+      "path": "BBCommon.UIUtil.Editor.csproj",
+      "msbuildProject": "BBCommon.UIUtil.Editor.csproj"
+    },
+    "BonbonCustom/1.0.0": {
+      "type": "project",
+      "path": "BonbonCustom.csproj",
+      "msbuildProject": "BonbonCustom.csproj"
+    },
+    "BonbonCustom.Editor/1.0.0": {
+      "type": "project",
+      "path": "BonbonCustom.Editor.csproj",
+      "msbuildProject": "BonbonCustom.Editor.csproj"
+    },
+    "BonbonCustom.Ultils/1.0.0": {
+      "type": "project",
+      "path": "BonbonCustom.Ultils.csproj",
+      "msbuildProject": "BonbonCustom.Ultils.csproj"
+    },
+    "Bonbongame.Extensions/1.0.0": {
+      "type": "project",
+      "path": "Bonbongame.Extensions.csproj",
+      "msbuildProject": "Bonbongame.Extensions.csproj"
+    },
+    "BonbonMonoList/1.0.0": {
+      "type": "project",
+      "path": "BonbonMonoList.csproj",
+      "msbuildProject": "BonbonMonoList.csproj"
+    },
+    "BonbonMonoList.Editor/1.0.0": {
+      "type": "project",
+      "path": "BonbonMonoList.Editor.csproj",
+      "msbuildProject": "BonbonMonoList.Editor.csproj"
+    },
+    "MCPForUnity.Editor/1.0.0": {
+      "type": "project",
+      "path": "MCPForUnity.Editor.csproj",
+      "msbuildProject": "MCPForUnity.Editor.csproj"
+    },
+    "MCPForUnity.Runtime/1.0.0": {
+      "type": "project",
+      "path": "MCPForUnity.Runtime.csproj",
+      "msbuildProject": "MCPForUnity.Runtime.csproj"
+    },
+    "Sirenix.OdinInspector.Modules.UnityMathematics/1.0.0": {
+      "type": "project",
+      "path": "Sirenix.OdinInspector.Modules.UnityMathematics.csproj",
+      "msbuildProject": "Sirenix.OdinInspector.Modules.UnityMathematics.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    ".NETStandard,Version=v2.1": [
+      "Assembly-CSharp-firstpass >= 1.0.0",
+      "BBCommon.UIUtil.Editor >= 1.0.0",
+      "BonbonCustom.Ultils >= 1.0.0",
+      "Bonbongame.Extensions >= 1.0.0",
+      "Sirenix.OdinInspector.Modules.UnityMathematics >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\tu\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Assembly-CSharp.csproj",
+      "projectName": "Assembly-CSharp",
+      "projectPath": "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Assembly-CSharp.csproj",
+      "packagesPath": "C:\\Users\\tu\\.nuget\\packages\\",
+      "outputPath": "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Temp\\obj\\Assembly-CSharp\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\tu\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "netstandard2.1"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "projectReferences": {
+            "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Assembly-CSharp-firstpass.csproj": {
+              "projectPath": "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Assembly-CSharp-firstpass.csproj"
+            },
+            "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\BBCommon.UIUtil.Editor.csproj": {
+              "projectPath": "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\BBCommon.UIUtil.Editor.csproj"
+            },
+            "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonCustom.Ultils.csproj": {
+              "projectPath": "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\BonbonCustom.Ultils.csproj"
+            },
+            "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Bonbongame.Extensions.csproj": {
+              "projectPath": "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Bonbongame.Extensions.csproj"
+            },
+            "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Sirenix.OdinInspector.Modules.UnityMathematics.csproj": {
+              "projectPath": "D:\\UnityProject\\PeopleFlow_TrippleQTesting\\Sirenix.OdinInspector.Modules.UnityMathematics.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.200"
+    },
+    "frameworks": {
+      "netstandard2.1": {
+        "targetAlias": "netstandard2.1",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

@@ -25,12 +25,13 @@ namespace Bonbongame.Ultils
                 case GridSetupType.Null:
                     grid = null;
                     break;
-                case GridSetupType.This:
-                    grid = GetComponent<Grid>();
-                    break;
                 case GridSetupType.Parent:
                     grid = GetComponentInParent<Grid>();
                     break;
+                case GridSetupType.This:
+                    grid = GetComponent<Grid>();
+                    break;
+                
                 case GridSetupType.Custom:
                     break;
             }
